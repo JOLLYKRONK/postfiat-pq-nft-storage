@@ -1,0 +1,121 @@
+{
+  "schema": "pq-nft-pointer.sprint-1-manifest.v1",
+  "generated_at_utc": "2026-12-28T19:17:08Z",
+  "pack_root_relative_paths": true,
+  "file_count": 19,
+  "total_bytes": 283881,
+  "manifest_excludes_self": true,
+  "profile": "pf.nft.pointer.v1",
+  "profile_version": "1.0",
+  "evidence_cut": "postfiatorg/postfiatl1v2@81ce9a9fa9952f2d2982a76c1c32ec8e435fbb35",
+  "revision": "2026-12-27b",
+  "owner": "jolly (jollydinger; typed sign-off recorded)",
+  "scope": "controlled-testnet planning only; no production/mainnet/real-value custody/external-audit claim",
+  "status": {
+    "decisions": "anchor selection approved/frozen by jolly; revision storage-layer direction recorded; PD-09-PD-15 open (not claimed closed)",
+    "revision_changelog": "docs/evidence/pq-nft-pointer/revision-record-2026-12-27b.md",
+    "threat_model": "v0.1 anchor baseline + v0.2 revision addendum; S6 finalizes",
+    "store_net_vectors": "planned placeholder only; PD-09 open; S2 materializes >=32 vectors",
+    "legacy_provider_probe": "cut/removed from active pack under revision 2026-12-27b; never run; not a StoreNet admission gate",
+    "testnet_preflight_tooling_selftest": "2/2 loopback mock tests passed (read-only; no credentials/chain writes)",
+    "testnet_preflight": "partial; live testnet-1 observation pending approved endpoint",
+    "revision_handoff": "docs/handoffs/2026-12-27___pq-nft-pointer__sprint-1-to-s2-revision-handoff.md"
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 10698,
+      "sha256": "7e17d1378f3686f3e3e455924fad6039f7d48649fa0c5a72ad505c7e662dafaa"
+    },
+    {
+      "path": "docs/evidence/pq-nft-pointer/decision-record-2026-12-28.md",
+      "bytes": 11225,
+      "sha256": "f0ea43e9225b37b318605b16f03bdedd129fd919efbecfb41e367bfb864e2570"
+    },
+    {
+      "path": "docs/evidence/pq-nft-pointer/prototype-decision-log-2026-12-28.md",
+      "bytes": 8816,
+      "sha256": "b9f7a34d2fbab17149836e3ddfc0ce7ced5581700729af2dfa8ee556efa01ae5"
+    },
+    {
+      "path": "docs/evidence/pq-nft-pointer/rejection-record-options-b-c.md",
+      "bytes": 6873,
+      "sha256": "4967defd24d0211e10dab0944958937eb069d9dd410fd5745d1f6c84d2a333e1"
+    },
+    {
+      "path": "docs/evidence/pq-nft-pointer/revision-record-2026-12-27b.md",
+      "bytes": 22574,
+      "sha256": "18b3b8d04a8b30e5824104da564069cd700a79cf7493ada1385f9b4651aa741b"
+    },
+    {
+      "path": "docs/evidence/pq-nft-pointer/sprint-1-acceptance-checklist.md",
+      "bytes": 8320,
+      "sha256": "72a8650303a02c08370576d0f7a8752d9c22fa355fc7c55d547d0ee36dfb6d71"
+    },
+    {
+      "path": "docs/evidence/pq-nft-pointer/stale-devnet2-probe-2026-12-28.json",
+      "bytes": 28815,
+      "sha256": "6841cfd39d2ef29ccb82c6fb348ad0980591ab7e31402948a75f434435fb7f5b"
+    },
+    {
+      "path": "docs/evidence/pq-nft-pointer/testnet-preflight-capture-selftest.json",
+      "bytes": 1100,
+      "sha256": "49e937fd6d6c51aaed7f90e5d756c4368d9c6adb6ba1aa29958f13845102322e"
+    },
+    {
+      "path": "docs/evidence/pq-nft-pointer/testnet-preflight-recapture-2026-12-28.md",
+      "bytes": 11320,
+      "sha256": "ece0d51f19274ad62a6ce90b24bfb61c5fab34e396dee6c8b0207049d98f1a32"
+    },
+    {
+      "path": "docs/evidence/pq-nft-pointer/threat-model-v0.1.md",
+      "bytes": 22503,
+      "sha256": "063f987e9fc18e61b4b01657e62117ae3e213e17ccaa9ddd79178899a034a83e"
+    },
+    {
+      "path": "docs/evidence/pq-nft-pointer/threat-model-v0.2.md",
+      "bytes": 17059,
+      "sha256": "5baf77c65166853cd3e8b37c8c00765b0f4e79d3474ec4d90f0ae2ee50e96b91"
+    },
+    {
+      "path": "docs/fixtures/nft-content-v1/vector-matrix.json",
+      "bytes": 36461,
+      "sha256": "1aa889d06659125a32e2f9db44787b59eedee59fd617bd5b58b98ab981df1848"
+    },
+    {
+      "path": "docs/fixtures/nft-content-v1/vector-matrix.md",
+      "bytes": 20213,
+      "sha256": "447ac386b63aab0c038a6bfb3362a5ed6bda346d5f4f67142edd24fe4aff6707"
+    },
+    {
+      "path": "docs/fixtures/store-net-v1/README.md",
+      "bytes": 2855,
+      "sha256": "886eaed3807f12a03876d397a604844a0c53bad8f3afcbec8709408da1808168"
+    },
+    {
+      "path": "docs/handoffs/2026-12-27___pq-nft-pointer__sprint-1-to-s2-revision-handoff.md",
+      "bytes": 22677,
+      "sha256": "3c2ca9e4ff1967c7c00ca9eac18c23134637ee813f1b02f7acf5c0f661b8df90"
+    },
+    {
+      "path": "docs/runbooks/pq-store-net/README.md",
+      "bytes": 2277,
+      "sha256": "40b949f7477b77401b69c8a0704a1eb34986f7dd56f267905ebf04c4d4611b93"
+    },
+    {
+      "path": "docs/specs/pq-nft-pointer-v1.md",
+      "bytes": 37211,
+      "sha256": "2b9d726ec68bbdf57ce6c006b8a86373ba119643eae6ac90fabb8a4fcee02cfb"
+    },
+    {
+      "path": "tools/pq-nft-pointer/testnet_preflight_capture.py",
+      "bytes": 8915,
+      "sha256": "13eb1cac6b877de29bd7a25bc13f949e2edd2dcb644c7a413efc921f681b68d2"
+    },
+    {
+      "path": "tools/pq-nft-pointer/tests/test_testnet_preflight_capture.py",
+      "bytes": 3969,
+      "sha256": "eaa7674e27c1807481dd9e2ddc658e68bfe62f968f8a9e6355b7ae2c26660b73"
+    }
+  ]
+}

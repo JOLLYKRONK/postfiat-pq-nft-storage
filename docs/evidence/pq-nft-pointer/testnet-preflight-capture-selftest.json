@@ -1,0 +1,31 @@
+{
+  "schema": "pq-nft-pointer.testnet-preflight-capture-selftest.v1",
+  "recorded_at_utc": "2026-12-28T06:18:24Z",
+  "revision": "2026-12-27b",
+  "profile": "pf.nft.pointer.v1",
+  "profile_version": "1.0",
+  "test_command": "PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tools/pq-nft-pointer/tests",
+  "test_result": {
+    "total": 2,
+    "passed": 2,
+    "failed": 0,
+    "ok": true,
+    "test_names": [
+      "test_capture_accepts_matching_chain",
+      "test_capture_refuses_wrong_chain"
+    ]
+  },
+  "environment": {
+    "network": "loopback mock only",
+    "external_chain_rpc_called": false,
+    "credentials_used": false,
+    "chain_writes": false,
+    "read_only_methods": [
+      "status",
+      "validators",
+      "server_info",
+      "account_tx_index_status"
+    ]
+  },
+  "note": "Read-only testnet preflight capture tooling self-test evidence only. It is not a live testnet-1 observation; live preflight remains PENDING approved endpoint. Legacy provider-probe tests/tooling were removed under revision 2026-12-27b cleanup. Public-safe: no local paths/usernames/secrets."
+}
