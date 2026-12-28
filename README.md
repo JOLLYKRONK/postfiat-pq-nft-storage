@@ -6,6 +6,8 @@
 - `docs/memos/Post-Fiat-Post-Quantum-NFT-Storage-Options-Memo-2026-12-26.md` — prior options research memo (decision input).
 - `docs/specs/`, `docs/evidence/`, `docs/fixtures/`, `docs/runbooks/`, `docs/handoffs/`, `tools/` — Sprint 1 evidence pack (files mapped below).
 
+**Implementation workflow (Sprint 2 onward):** code is developed in a fork of `postfiatorg/postfiatl1v2`; the final PR carries upstream-shaped implementation/docs only. This repo remains the canonical planning/evidence source. See `SPRINT-PLAN.md` §4.1.
+
 **Date:** 2026-12-28 UTC; **Revision:** 2026-12-27b storage-layer alignment (revision record dated 2026-12-27)  
 **Owner:** jolly (jollydinger; typed sign-off recorded in decisions)  
 **Scope:** controlled-testnet planning only; not production/mainnet/real-value custody/external audit.  

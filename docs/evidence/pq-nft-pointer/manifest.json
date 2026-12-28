@@ -1,9 +1,9 @@
 {
   "schema": "pq-nft-pointer.sprint-1-manifest.v1",
-  "generated_at_utc": "2026-12-28T19:17:08Z",
+  "generated_at_utc": "2026-12-28T19:28:26Z",
   "pack_root_relative_paths": true,
   "file_count": 19,
-  "total_bytes": 283881,
+  "total_bytes": 284137,
   "manifest_excludes_self": true,
   "profile": "pf.nft.pointer.v1",
   "profile_version": "1.0",
@@ -24,8 +24,8 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 10698,
-      "sha256": "7e17d1378f3686f3e3e455924fad6039f7d48649fa0c5a72ad505c7e662dafaa"
+      "bytes": 10954,
+      "sha256": "241edae86c456a224fad15f5b3181af54800d5d220251b41f9560f949d062ff1"
     },
     {
       "path": "docs/evidence/pq-nft-pointer/decision-record-2026-12-28.md",
